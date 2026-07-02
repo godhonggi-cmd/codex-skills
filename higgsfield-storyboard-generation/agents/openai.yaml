@@ -1,0 +1,4 @@
+interface:
+  display_name: "Higgsfield Storyboard Generation"
+  short_description: "Run Higgsfield storyboard batches end to end."
+  default_prompt: "Use $higgsfield-storyboard-generation to generate this storyboard in Higgsfield, download variants, and select the best frame per cut."
